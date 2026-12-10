@@ -1,0 +1,19 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Model artifacts
+*.pkl
+*.h5
+*.keras
+
+# Temporary files
+*.log
+.DS_Store
