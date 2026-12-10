@@ -17,3 +17,7 @@ venv/
 # Temporary files
 *.log
 .DS_Store
+
+
+#config file
+.env
